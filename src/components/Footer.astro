@@ -1,8 +1,11 @@
 ---
+import { getGlossaryTerms } from "../lib/content.js";
+
 export interface Props {
   current?: "home" | "blog" | "page";
 }
 const { current = "home" } = Astro.props;
+const hasGlossary = getGlossaryTerms().length > 0;
 ---
 
 <footer class="component_footer">
@@ -19,6 +22,7 @@ const { current = "home" } = Astro.props;
             ) : (
               <a class="text-size-medium text-weight-medium" href="/blog">Blog</a>
             )}
+            {hasGlossary && <a class="text-size-medium text-weight-medium" href="/glossary">Glossary</a>}
           </div>
           {current === "home" ? (
             <a aria-current="page" class="component_footer_image w-inline-block w--current" href="/">

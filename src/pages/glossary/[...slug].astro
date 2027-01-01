@@ -1,0 +1,20 @@
+---
+import GlossaryIndex from "../../components/GlossaryIndex.astro";
+import GlossaryTerm from "../../components/GlossaryTerm.astro";
+import { getGlossaryTerms } from "../../lib/content.js";
+
+// /glossary lists every published term and /glossary/<slug> is one term.
+// Nothing is generated while all terms are drafts.
+export function getStaticPaths() {
+  const terms = getGlossaryTerms();
+  if (terms.length === 0) return [];
+  return [
+    { params: { slug: undefined } },
+    ...terms.map((term) => ({ params: { slug: term.slug }, props: { term } })),
+  ];
+}
+
+const { term } = Astro.props;
+---
+
+{term ? <GlossaryTerm term={term} /> : <GlossaryIndex />}

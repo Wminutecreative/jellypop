@@ -1,0 +1,184 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "./Navbar.astro";
+import Footer from "./Footer.astro";
+import GlobalEmbeds from "./GlobalEmbeds.astro";
+import PopupForm from "./PopupForm.astro";
+import ArticleStyles from "./ArticleStyles.astro";
+import { getGlossaryTerms, unlinkDrafts } from "../lib/content.js";
+
+const { term } = Astro.props;
+const terms = getGlossaryTerms();
+const related = term.related
+  .map((slug: string) => terms.find((t) => t.slug === slug))
+  .filter(Boolean);
+
+const glossaryUrl = "https://www.jellypop.design/glossary";
+const url = `${glossaryUrl}/${term.slug}`;
+const definition = term.definition.replace(/<[^>]+>/g, "");
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "@id": `${url}#term`,
+      name: term.term,
+      ...(term.also.length > 0 && { alternateName: term.also }),
+      description: definition,
+      url,
+      inDefinedTermSet: glossaryUrl,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Glossary", item: glossaryUrl },
+        { "@type": "ListItem", position: 2, name: term.term, item: url },
+      ],
+    },
+  ],
+};
+---
+
+<Layout
+  title={term["meta-title"]}
+  description={term["meta-description"]}
+  canonicalPath={`/glossary/${term.slug}`}
+>
+  <ArticleStyles slot="head-extra" />
+
+  <div class="page-wrapper">
+    <GlobalEmbeds />
+    <PopupForm pageId="glossary" />
+    <div class="main-wrapper overflow-visible">
+      <Navbar current="page" />
+      <article class="glossary-term">
+        <div class="padding-global">
+          <div class="container-large">
+            <nav class="breadcrumb_component" aria-label="Breadcrumb">
+              <a class="breadcrumb-link" href="/glossary">Glossary</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">{term.term}</span>
+            </nav>
+            <h1 class="heading-style-h1 text-size-xxlarge">{term.heading}</h1>
+            <p class="glossary-definition" set:html={unlinkDrafts(term.definition)} />
+            {
+              term.also.length > 0 && (
+                <p class="glossary-also">Also called: {term.also.join(", ")}</p>
+              )
+            }
+            <div class="blog-post-detail-section_component glossary-layout">
+              <div
+                class="blog-rich-text w-richtext content32_content"
+                set:html={unlinkDrafts(term.content)}
+              />
+              <aside>
+                {
+                  related.length > 0 && (
+                    <div class="glossary-related">
+                      <h2>Related terms</h2>
+                      <ul role="list">
+                        {related.map((t) => (
+                          <li>
+                            <a href={`/glossary/${t.slug}`}>{t.term}</a>
+                            <p>{t.short}</p>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )
+                }
+                <div class="content_cta-left">
+                  <div class="text-size-xlarge text-weight-semibold">
+                    Working on a pack?
+                  </div>
+                  <p class="text-color-white-70 glossary-cta-text">
+                    Tell us what you sell and where. We will tell you what the
+                    pack needs to do.
+                  </p>
+                  <a
+                    class="button_primary_fixed-size blog_cta_button button-padding_bottom w-inline-block"
+                    data-popup-open=""
+                    aria-haspopup="dialog"
+                    href="#"
+                    rel="nofollow"
+                  >
+                    <div class="button-text text-color-white button-text_semibold">
+                      Book a Call
+                    </div>
+                  </a>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </article>
+      <Footer current="page" />
+    </div>
+  </div>
+
+  <Fragment slot="scripts-extra">
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(schema)}
+    />
+  </Fragment>
+</Layout>
+
+<style>
+  .glossary-term {
+    padding: 8rem 0 4rem;
+  }
+  .glossary-term h1 {
+    margin: 1.5rem 0;
+  }
+  .glossary-definition {
+    max-width: 48rem;
+    font-size: 1.375rem;
+    line-height: 1.55;
+  }
+  .glossary-also {
+    margin-top: 1rem;
+    color: #444;
+  }
+  .glossary-term .glossary-layout {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    margin-top: 1rem;
+  }
+  .glossary-layout :global(.blog-rich-text h2) {
+    margin-top: 3rem;
+    font-size: 1.75rem;
+    line-height: 1.25;
+  }
+  .glossary-related h2 {
+    margin: 3rem 0 1rem;
+    font-size: 1.25rem;
+  }
+  .glossary-related ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .glossary-related li {
+    padding: 0.75rem 0;
+    border-top: 1px solid #d9d9d9;
+  }
+  .glossary-related a {
+    color: #131313;
+    font-weight: 600;
+  }
+  .glossary-related p {
+    margin: 0;
+    color: #444;
+  }
+  .glossary-cta-text {
+    margin: 0.75rem 0 1.25rem;
+  }
+  @media screen and (max-width: 991px) {
+    .glossary-term .glossary-layout {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0;
+    }
+  }
+</style>

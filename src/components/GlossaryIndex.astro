@@ -1,0 +1,149 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "./Navbar.astro";
+import Footer from "./Footer.astro";
+import GlobalEmbeds from "./GlobalEmbeds.astro";
+import PopupForm from "./PopupForm.astro";
+import { getGlossaryTerms } from "../lib/content.js";
+
+const terms = getGlossaryTerms();
+const letters = [...new Set(terms.map((t) => t.term[0].toUpperCase()))];
+const url = "https://www.jellypop.design/glossary";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": url,
+  name: "Packaging and FMCG Glossary",
+  url,
+  hasDefinedTerm: terms.map((t) => ({
+    "@type": "DefinedTerm",
+    name: t.term,
+    url: `${url}/${t.slug}`,
+  })),
+};
+---
+
+<Layout
+  title="Packaging and FMCG Glossary for Indian Brands | Jellypop"
+  description="Plain-English definitions of packaging, printing and FMCG trade terms, with Indian examples and specs you can use when briefing a printer or designer."
+  canonicalPath="/glossary"
+>
+  <div class="page-wrapper">
+    <GlobalEmbeds />
+    <PopupForm pageId="glossary" />
+    <div class="main-wrapper">
+      <Navbar current="page" />
+      <section class="blog-featured-section" data-hero="">
+        <div class="padding-global">
+          <div class="container-large">
+            <h1 class="heading-style-h1 text-color-black">
+              Packaging and FMCG Glossary
+            </h1>
+            <div class="padding-bottom padding-small"></div>
+            <p class="text-size-medium text-weight-normal text-color-1f1f1f glossary-intro">
+              The words printers, distributors and retail buyers use, explained
+              for founders. Each term comes with specs and when to use it.
+            </p>
+            <nav class="glossary-letters" aria-label="Jump to a letter">
+              {letters.map((letter) => <a href={`#${letter}`}>{letter}</a>)}
+            </nav>
+            {
+              letters.map((letter) => (
+                <section class="glossary-group" id={letter}>
+                  <h2>{letter}</h2>
+                  <ul class="glossary-list" role="list">
+                    {terms
+                      .filter((t) => t.term[0].toUpperCase() === letter)
+                      .map((t) => (
+                        <li>
+                          <a href={`/glossary/${t.slug}`}>
+                            <h3>{t.term}</h3>
+                            <p>{t.short}</p>
+                          </a>
+                        </li>
+                      ))}
+                  </ul>
+                </section>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+      <Footer current="page" />
+    </div>
+  </div>
+
+  <Fragment slot="scripts-extra">
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(schema)}
+    />
+  </Fragment>
+</Layout>
+
+<style>
+  .glossary-intro {
+    max-width: 42rem;
+  }
+  .glossary-letters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 2rem 0 3rem;
+  }
+  .glossary-letters a {
+    min-width: 2.75rem;
+    padding: 0.5rem;
+    border: 1px solid #d9d9d9;
+    border-radius: 0.25rem;
+    color: #131313;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+  }
+  .glossary-letters a:hover,
+  .glossary-letters a:focus-visible {
+    background-color: #131313;
+    color: #fff;
+  }
+  .glossary-group {
+    padding: 2rem 0;
+    border-top: 1px solid #d9d9d9;
+    scroll-margin-top: 6rem;
+  }
+  .glossary-group h2 {
+    margin: 0 0 1.25rem;
+    font-size: 2rem;
+  }
+  .glossary-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .glossary-list li {
+    padding: 0;
+  }
+  .glossary-list a {
+    display: block;
+    color: #131313;
+    text-decoration: none;
+  }
+  .glossary-list h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+  .glossary-list a:hover h3,
+  .glossary-list a:focus-visible h3 {
+    text-decoration: underline;
+  }
+  .glossary-list p {
+    margin: 0;
+    color: #444;
+  }
+</style>
