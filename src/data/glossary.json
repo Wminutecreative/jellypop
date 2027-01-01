@@ -564,5 +564,583 @@
     "updated-date": "2027-01-01",
     "draft": true,
     "content": "<h2>What does a C&F agent do?</h2><ul><li>Receives stock from the factory and checks it</li><li>Stores it and keeps records by batch</li><li>Raises invoices and dispatches orders for the company</li><li>Arranges transport to distributors</li><li>Handles damaged and returned goods as agreed</li></ul><h2>How is it different from a distributor?</h2><div class=\"table-wrapper\"><table><thead><tr><th></th><th>C&F agent</th><th>Distributor</th></tr></thead><tbody><tr><td>Owns the stock?</td><td><a href=\"https://beaconfiling.com/blog/distribution-network-india-dealer-models\">No</a></td><td>Yes</td></tr><tr><td>Takes price and expiry risk?</td><td>Usually not</td><td>Yes, unless agreed otherwise</td></tr><tr><td>Finds shops and sells?</td><td>No</td><td>Yes</td></tr><tr><td>Paid by</td><td>Fee or commission</td><td>Margin on sales</td></tr></tbody></table></div><p>If you need someone to open shops for you, a C&F agent is the wrong hire. You want a distributor.</p><h2>When does a brand need one?</h2><p>When you supply many distributors in a state far from your factory, and late deliveries are costing you orders. Before that stage, a third-party warehouse or one good distributor is usually enough.</p><h2>What does it cost?</h2><p>Agents may charge a percentage of sales, a fixed monthly fee, or both, and rates differ by product and volume. Ask what is included: rent, labour, insurance, software and outward freight are often charged separately.</p><h2>Get this agreed in writing</h2><p>Who pays for loss and damage, how often stock is counted, how returns are handled, insurance cover, notice period, and your right to inspect. Ask a tax adviser about registration in that state as well.</p><h2>What it means for your cartons</h2><p>Your goods will be loaded and unloaded several times. Print the batch number, variant, quantity and stacking limit on at least two sides of the shipper, and test that it survives the stack height the agent uses.</p>"
+  },
+  {
+    "slug": "bopp-tape",
+    "term": "BOPP Tape",
+    "heading": "What is BOPP tape?",
+    "category": "Materials",
+    "also": [
+      "packing tape",
+      "brown tape",
+      "self adhesive tape"
+    ],
+    "short": "The clear or brown plastic tape used to seal shipping cartons.",
+    "definition": "BOPP tape is a strip of stretched polypropylene film with glue on one side. It is the clear or brown tape used to close cartons. BOPP stands for biaxially oriented polypropylene, the same family of film used in snack packs.",
+    "meta-title": "BOPP Tape: Meaning, Micron, Sizes and How to Choose",
+    "meta-description": "BOPP tape is the clear or brown tape used to seal cartons. See what micron means, common widths, printed tape and why boxes pop open in transit.",
+    "related": [
+      "bopp-film",
+      "3-ply-corrugated-box",
+      "mailer-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>What do the numbers on a tape roll mean?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Detail</th><th>What it tells you</th><th>What to ask</th></tr></thead><tbody><tr><td>Micron</td><td>Total thickness of film plus glue</td><td>How much of it is glue</td></tr><tr><td>Width</td><td>Usually 48 mm or 72 mm</td><td>Whether it suits your box gap</td></tr><tr><td>Length</td><td>Metres on the roll</td><td>The true length, measured</td></tr><tr><td>Colour</td><td>Clear, brown or printed</td><td>Minimum order for print</td></tr></tbody></table></div><p>Two rolls with the same micron can behave differently. One may have thicker film and very little glue, and that roll lifts off dusty board. Ask for the film and glue figures separately.</p><h2>When should you use printed tape?</h2><p>Printed tape is the cheapest way to brand a plain brown box. It suits a young D2C brand that cannot yet order a large run of printed cartons. It also shows when a parcel has been opened and resealed with ordinary tape.</p><p>Keep the design simple. Tape stretches as it is pulled, so thin lines and small text distort. A repeated logo in one colour works best.</p><h2>Why does tape fail?</h2><ul><li><strong>Recycled board is dusty.</strong> Press the tape down firmly, or use a stronger glue.</li><li><strong>The box is overfilled.</strong> The flaps push up against the seal all the way to the customer.</li><li><strong>The strip is too short.</strong> Run it at least 5 cm down each side.</li><li><strong>The store is cold or damp.</strong> Glue grips less well in both.</li></ul><p>Seal five boxes, leave them overnight under a weight, and check the edges in the morning. If a corner has lifted, it will open in a courier van. For the rest of the parcel, read how <a href=\"https://www.jellypop.design/blog/how-packaging-impacts-ecommerce-conversions\">packaging affects online sales</a>.</p>"
+  },
+  {
+    "slug": "hologram-sticker",
+    "term": "Hologram Sticker",
+    "heading": "What is a hologram sticker?",
+    "category": "Print and production",
+    "also": [
+      "security hologram",
+      "tamper proof sticker",
+      "holographic label"
+    ],
+    "short": "A shiny security label that is hard to copy and shows tampering.",
+    "definition": "A hologram sticker is a label with a light-shifting pattern that changes as you tilt it. Brands use it to show that a product is genuine and that the pack has not been opened. Ordinary printers and scanners cannot reproduce the effect.",
+    "meta-title": "Hologram Sticker: Uses, Types and What It Can't Do",
+    "meta-description": "A hologram sticker is a shiny security label that is hard to copy. Learn the types, where to place one and why it will not stop fakes without a check.",
+    "related": [
+      "sachet-packaging",
+      "mono-carton",
+      "hang-tag"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>What types are there?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Type</th><th>What happens when you peel it</th><th>Good for</th></tr></thead><tbody><tr><td>Plain hologram</td><td>Comes off in one piece</td><td>Decoration, low security</td></tr><tr><td>Tamper evident</td><td>Leaves a pattern or the word VOID behind</td><td>Seals on cartons and caps</td></tr><tr><td>Numbered</td><td>Each sticker has its own number</td><td>Tracking and warranty</td></tr><tr><td>Hologram with QR code</td><td>Customer scans to check</td><td>Products that are often copied</td></tr></tbody></table></div><p>For a seal, choose the tamper evident type. A plain hologram can be peeled from an empty genuine box and moved to a fake one.</p><h2>Where should it go?</h2><p>Place it across the opening, so that the pack cannot be opened without breaking it. A sticker in the middle of the front panel proves nothing.</p><p>Leave a clear area for it in the artwork from the start. Added late, it often covers the batch number or a line of legal text.</p><h2>Does it stop fakes?</h2><p>Only if somebody checks. Copiers can order their own shiny sticker, and most shoppers cannot tell one hologram from another. The sticker works when you tell people what to look for, on the pack and on your website.</p><p>A numbered code gives you more. If one code is scanned in six cities, you know it was copied and roughly where.</p><h2>Is it worth the cost?</h2><ul><li>Yes, if people already copy your product or you sell high-priced items.</li><li>Yes, if refilled packs are a known problem in your category.</li><li>Probably not for a new brand that few people know. Spend on the <a href=\"https://www.jellypop.design/fmcg-packaging-design\">pack design</a> first.</li></ul>"
+  },
+  {
+    "slug": "pet-bottle",
+    "term": "PET Bottle",
+    "heading": "What is a PET bottle?",
+    "category": "Pack formats",
+    "also": [
+      "PET jar",
+      "polyethylene terephthalate bottle",
+      "plastic bottle"
+    ],
+    "short": "A clear, light plastic bottle used for water, drinks, oil and sauces.",
+    "definition": "A PET bottle is a clear, light bottle made from polyethylene terephthalate, a type of polyester. It is used for water, soft drinks, cooking oil, sauces and personal care. It carries recycling code 1, usually moulded into the base.",
+    "meta-title": "PET Bottle: Full Form, Uses, Limits and Label Options",
+    "meta-description": "PET bottles are the clear plastic bottles used for water, oil and drinks. See the full form, how they are made, what they cannot hold and which labels fit.",
+    "related": [
+      "plastic-codes",
+      "shrink-sleeve",
+      "tetra-pack"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>How is it made?</h2><p>The factory starts with a preform, a thick tube that already has its screw neck. It is heated, stretched and blown into a mould. This means that two bottles of different shapes can share the same neck and cap.</p><p>That matters for your budget. Using a standard shape needs no new mould. A custom shape does, along with a larger order.</p><h2>Where does PET work well?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Product</th><th>Suits PET?</th><th>Why</th></tr></thead><tbody><tr><td>Water</td><td>Yes</td><td>Clear, light, does not shatter</td></tr><tr><td>Fizzy drinks</td><td>Yes</td><td>Holds pressure with the right base</td></tr><tr><td>Cooking oil</td><td>Yes</td><td>Clear and strong at 1 litre</td></tr><tr><td>Hot-filled sauce or juice</td><td>Only special grades</td><td>Ordinary PET softens and shrinks</td></tr><tr><td>Light-sensitive oils</td><td>With care</td><td>Clear walls let light in</td></tr></tbody></table></div><p>If your product is filled hot, tell the bottle supplier the temperature before you choose a shape.</p><h2>Which label should you use?</h2><p>A wraparound film label suits straight sides and large volumes. A sticker label suits small runs. A <a href=\"https://www.jellypop.design/glossary/shrink-sleeve\">shrink sleeve</a> covers curved shapes and gives you the whole surface to print on, at a higher cost.</p><h2>What to check on a sample</h2><ul><li>Squeeze it. A thin wall buckles and creases the label.</li><li>Stack four full ones overnight.</li><li>Drop a full, capped bottle from table height.</li><li>Lay it on its side for a day and look for leaks at the cap.</li></ul><p>Our guide to <a href=\"https://www.jellypop.design/blog/water-bottle-label-design\">water bottle label design</a> covers sizing the label.</p>"
+  },
+  {
+    "slug": "tetra-pack",
+    "term": "Tetra Pack",
+    "heading": "What is a tetra pack?",
+    "category": "Pack formats",
+    "also": [
+      "Tetra Pak",
+      "aseptic carton",
+      "liquid carton"
+    ],
+    "short": "A layered paper-based carton that keeps milk and juice fresh unchilled.",
+    "definition": "A tetra pack is a carton made of paperboard, plastic and often a thin layer of aluminium. It holds milk, juice and other liquids. Tetra Pak is the name of a company, and people use it for similar cartons from any maker.",
+    "meta-title": "Tetra Pack: Meaning, Layers, Uses and Alternatives",
+    "meta-description": "Tetra pack is the everyday name for the layered carton used for milk and juice. See what it is made of, why it lasts unchilled and if a small brand can use it.",
+    "related": [
+      "pet-bottle",
+      "bag-in-box",
+      "spout-pouch"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Why does it last without a fridge?</h2><p>The carton does only half the work. In aseptic packing, the liquid is heat-treated, the carton is sterilised separately, and the two meet in a sterile machine. No germs get in, so the sealed pack keeps for months at room temperature.</p><p>Once opened, it needs a fridge like any other carton.</p><h2>What is each layer for?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Layer</th><th>Job</th></tr></thead><tbody><tr><td>Paperboard</td><td>Stiffness and a surface to print on</td></tr><tr><td>Polyethylene</td><td>Seals the pack and keeps liquid in</td></tr><tr><td>Aluminium foil</td><td>Blocks light and oxygen in long-life packs</td></tr></tbody></table></div><p>Cartons for chilled milk may leave out the foil, because the milk is sold within days.</p><h2>Can a small brand use one?</h2><p>Rarely by buying a machine. Filling lines are expensive and need high volumes. Small drinks brands usually go to a contract packer that already has a line, and use the sizes it runs.</p><p>Ask the packer about sizes, minimum order, artwork template and how long a run takes to book.</p><p>If the minimum is too high, compare a <a href=\"https://www.jellypop.design/glossary/pet-bottle\">PET bottle</a>, a glass bottle or a <a href=\"https://www.jellypop.design/glossary/spout-pouch\">spout pouch</a>.</p><h2>What should you know about the design?</h2><ul><li>The printable area has folds and a side seam. Ask for the template first.</li><li>Ends and flaps are folded flat, so keep key text off them.</li><li>Packs sit side by side in trays. Check how six fronts look in a row.</li><li>It is a mixed material, so recycling depends on collection in your city. Avoid a bold green claim.</li></ul>"
+  },
+  {
+    "slug": "shrink-wrap",
+    "term": "Shrink Wrap",
+    "heading": "What is shrink wrap?",
+    "category": "Materials",
+    "also": [
+      "shrink film wrap",
+      "heat shrink packaging",
+      "shrink packing"
+    ],
+    "short": "Plastic film that tightens around a product when heated.",
+    "definition": "Shrink wrap is clear plastic film that is placed loosely around a product and then heated. The heat makes it shrink until it fits tightly. It holds items together, keeps dust off and shows whether a pack has been opened.",
+    "meta-title": "Shrink Wrap: Meaning, Film Types and Common Uses | Jellypop",
+    "meta-description": "Shrink wrap is plastic film that tightens around a product when heated. See the film types, how it differs from a shrink sleeve and when to avoid it.",
+    "related": [
+      "shrink-sleeve",
+      "ldpe",
+      "3-ply-corrugated-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>How is it different from similar films?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Film</th><th>How it tightens</th><th>Used for</th></tr></thead><tbody><tr><td>Shrink wrap</td><td>Heat</td><td>Multipacks, boxes, trays of bottles</td></tr><tr><td>Stretch film</td><td>Pulled tight by hand or machine</td><td>Holding cartons on a pallet</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/shrink-sleeve\">Shrink sleeve</a></td><td>Heat</td><td>A printed label on one bottle</td></tr></tbody></table></div><p>People mix these up when ordering. If you want cartons held on a pallet, ask for stretch film.</p><h2>Which film should you ask for?</h2><ul><li><strong>Polyolefin (POF):</strong> clear, soft and strong. Common around retail boxes and food packs.</li><li><strong>Polyethylene (PE):</strong> thicker and a little cloudy. Used for trays of water bottles.</li><li><strong>PVC:</strong> clear and cheap, though many brands avoid it over recycling and smell.</li></ul><p>Tell the supplier the product's weight and its sharpest corner. Corners cause most tears.</p><h2>When is it useful for a brand?</h2><p>It is a quick way to make a bundle. Three soaps in a wrap with one sticker can become an offer pack without a new carton. Check that the barcodes of the single packs are covered, or the billing counter may scan one soap instead of three.</p><h2>When should you skip it?</h2><p>Skip it if the box already closes firmly and nothing inside can spoil. Many customers see extra film as waste. Also avoid it on products that melt or warp, since the heat passes over the whole pack for a few seconds.</p><p>Bundle packs still need their own quantity and price details. Read our <a href=\"https://www.jellypop.design/blog/packaging-checklist-for-startups\">packaging checklist</a> before you print the sticker.</p>"
+  },
+  {
+    "slug": "creasing",
+    "term": "Creasing",
+    "heading": "What is creasing in printing?",
+    "category": "Print and production",
+    "also": [
+      "scoring",
+      "crease line",
+      "fold line"
+    ],
+    "short": "Pressing a line into board so that it folds cleanly.",
+    "definition": "Creasing is the process of pressing a line into paperboard so that it folds neatly in that place. A rounded steel rule pushes the board into a channel. The fibres bend instead of breaking, which gives a straight and clean fold.",
+    "meta-title": "Creasing in Printing: Meaning, and Why Boxes Crack",
+    "meta-description": "Creasing presses a line into board so that it folds cleanly. Learn how it differs from scoring and perforation, and how to stop ink cracking on the fold.",
+    "related": [
+      "dieline",
+      "die-cutting",
+      "mono-carton"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Creasing, scoring and perforation</h2><div class=\"table-wrapper\"><table><thead><tr><th>Process</th><th>What it does to the board</th><th>Used for</th></tr></thead><tbody><tr><td>Creasing</td><td>Presses a groove</td><td>Cartons, cards, covers</td></tr><tr><td>Scoring</td><td>Often means the same, or a light cut</td><td>Thick board and corrugated</td></tr><tr><td>Perforation</td><td>Cuts a row of small gaps</td><td>Tear-off strips and coupons</td></tr></tbody></table></div><p>Printers use \"scoring\" loosely. Ask whether they mean a pressed line or a cut line, because a cut weakens the box.</p><h2>Why does the ink crack on a fold?</h2><p>You will see it on dark boxes first. A thin white line appears along every edge. The usual causes are:</p><ul><li>The crease is too shallow for the thickness of the board.</li><li>The fold runs across the grain of the paper.</li><li>The board is heavily coated or has dried out.</li><li>There is solid dark ink across the fold and no lamination.</li></ul><p>Film lamination helps, since the plastic layer stretches over the fold. Where you can, avoid solid black across a corner.</p><h2>What is paper grain?</h2><p>Paper fibres line up in one direction when the sheet is made. Board folds more easily along the fibres than across them. The printer plans this, but ask the question if your box is tall and narrow.</p><h2>How to check a sample</h2><p>Fold each panel fully, open it, then fold it again. Look along the edge in daylight. The ink should be unbroken and the box should close square.</p><p>Ask for a sample on the final board with the final finish. A blank sample tells you about fit and nothing about cracking. Creases are marked on the <a href=\"https://www.jellypop.design/glossary/dieline\">dieline</a>, usually as a dashed line.</p>"
+  },
+  {
+    "slug": "art-paper",
+    "term": "Art Paper",
+    "heading": "What is art paper?",
+    "category": "Materials",
+    "also": [
+      "coated paper",
+      "art card",
+      "glossy paper"
+    ],
+    "short": "Smooth coated paper that prints sharp, bright colour.",
+    "definition": "Art paper is paper with a smooth mineral coating on one or both sides. The coating stops ink from soaking in, so photos and colours look sharp and bright. It is used for labels, leaflets, brochures, magazines and box wraps.",
+    "meta-title": "Art Paper: Meaning, GSM Range and Uses in Packaging",
+    "meta-description": "Art paper is coated paper that prints sharp, bright colour. See gloss vs matte, GSM for labels, leaflets and cards, and when uncoated paper is better.",
+    "related": [
+      "maplitho-paper",
+      "sbs-board",
+      "duplex-board"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Which weight should you choose?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Typical GSM</th><th>Feels like</th><th>Used for</th></tr></thead><tbody><tr><td>80 to 100</td><td>A magazine page</td><td>Labels, wraps, inserts</td></tr><tr><td>115 to 170</td><td>A good brochure</td><td>Leaflets, posters, box wraps</td></tr><tr><td>210 to 350</td><td>Card, sold as art card</td><td>Tags, sleeves, covers, cards</td></tr></tbody></table></div><p>GSM is the weight of one square metre of paper. A higher number usually feels thicker, but two papers of the same weight can differ.</p><h2>Gloss or matte?</h2><p><strong>Gloss</strong> makes photos and bright colour stand out. It also reflects shop lights, which makes small text harder to read.</p><p><strong>Matte</strong> looks calmer and is easier to read. It can show finger marks on dark colours, so ask for a protective coating.</p><p>Print the same design on both and hold them under a tube light. The choice is usually obvious.</p><h2>When is it the wrong paper?</h2><ul><li><strong>Anything wet or chilled.</strong> Plain art paper wrinkles and tears. Use a film label.</li><li><strong>Anything people write on.</strong> Pens skip on the coating. Use <a href=\"https://www.jellypop.design/glossary/maplitho-paper\">maplitho paper</a>.</li><li><strong>A natural, handmade look.</strong> Shine works against it. Try kraft or textured paper.</li><li><strong>A box that must carry weight.</strong> You need board such as <a href=\"https://www.jellypop.design/glossary/sbs-board\">SBS</a>.</li></ul><h2>What to tell your printer</h2><p>Say the weight, gloss or matte, one side or two, and the finish you want on top. For jar and bottle labels, also say where the product will be stored. That one line decides between paper and film. Our guide to <a href=\"https://www.jellypop.design/blog/jam-label\">jam labels</a> has a worked example.</p>"
+  },
+  {
+    "slug": "uv-printing",
+    "term": "UV Printing",
+    "heading": "What is UV printing?",
+    "category": "Print and production",
+    "also": [
+      "UV offset",
+      "UV curing",
+      "UV inkjet"
+    ],
+    "short": "Printing where ultraviolet light dries the ink instantly.",
+    "definition": "UV printing uses special ink that hardens as soon as ultraviolet light shines on it. The ink does not soak in or wait to dry. This lets printers work on plastic, metal, glass and coated board as well as paper.",
+    "meta-title": "UV Printing: Meaning, Uses and UV vs Spot UV | Jellypop",
+    "meta-description": "UV printing dries ink at once with ultraviolet light. See where it is used in packaging, how it differs from spot UV and what to check for food packs.",
+    "related": [
+      "printing-plate",
+      "embossing",
+      "gravure-printing"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>UV printing is not the same as spot UV</h2><div class=\"table-wrapper\"><table><thead><tr><th>Term</th><th>What it is</th><th>What you see</th></tr></thead><tbody><tr><td>UV printing</td><td>The way the ink dries</td><td>Sharp, bright print</td></tr><tr><td>Spot UV</td><td>Clear gloss varnish on chosen areas</td><td>A shiny logo on a matte box</td></tr><tr><td>Full UV coating</td><td>Clear gloss over the whole sheet</td><td>An all-over shine</td></tr></tbody></table></div><p>If you want a shiny logo, ask for spot UV. If you ask for \"UV\", you may get a quote for something else.</p><h2>Where is it used in packaging?</h2><ul><li>Short runs on finished items, such as jars, tins and gift boxes</li><li>Cartons on metallic or plastic-coated board, where ordinary ink stays wet</li><li>Samples and mockups that are needed in a day</li><li>Labels that must resist rubbing</li></ul><p>Flatbed UV printers can print straight on an object. There is no plate, so ten pieces are possible. The cost per piece stays high, so it is rarely right for thousands.</p><h2>What should you watch for?</h2><p><strong>Cracking.</strong> Hardened ink is less flexible. On a fold it can split, so check the crease on a real sample.</p><p><strong>Food contact.</strong> UV ink should not touch food or pass through thin board into it. Ask the printer for a low-migration ink and a written statement, and keep a sealed inner pack.</p><p><strong>Feel.</strong> Flatbed UV ink can sit slightly raised. Some brands like that, and some find it cheap.</p><h2>A quick test</h2><p>Scratch the print with a fingernail, rub it with a damp cloth, then bend it once. If it survives all three, it will survive a shelf. For other ways to add texture, see <a href=\"https://www.jellypop.design/glossary/embossing\">embossing</a>.</p>"
+  },
+  {
+    "slug": "ldpe",
+    "term": "LDPE",
+    "heading": "What is the full form of LDPE?",
+    "category": "Materials",
+    "also": [
+      "low density polyethylene",
+      "poly bag material",
+      "LD film"
+    ],
+    "short": "Soft, flexible plastic used in bags and as the sealing layer of pouches.",
+    "definition": "LDPE stands for low-density polyethylene. It is a soft, flexible plastic used for bags, liners, squeeze bottles and the inner layer of food pouches. It carries recycling code 4 and melts easily, which makes it good for heat sealing.",
+    "meta-title": "LDPE Full Form, Uses in Packaging and LDPE vs HDPE",
+    "meta-description": "LDPE stands for low-density polyethylene, the soft plastic in bags and pouch linings. See uses, how it differs from HDPE and what to ask a supplier.",
+    "related": [
+      "plastic-codes",
+      "bopp-film",
+      "shrink-wrap"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>LDPE or HDPE?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Point</th><th>LDPE</th><th>HDPE</th></tr></thead><tbody><tr><td>Feel</td><td>Soft and quiet</td><td>Stiffer, crackles</td></tr><tr><td>Look</td><td>Fairly clear</td><td>Cloudy or opaque</td></tr><tr><td>Strength</td><td>Stretches before it tears</td><td>Strong for its thickness</td></tr><tr><td>Typical use</td><td>Bread bags, pouch lining</td><td>Bottles, cans, carry bags</td></tr><tr><td>Recycling code</td><td>4</td><td>2</td></tr></tbody></table></div><p>HDPE is high-density polyethylene. The chains in it pack closely together, so it is harder and less clear.</p><h2>Where will you meet it?</h2><p>You may be using it without knowing. A snack pouch is usually several films stuck together. The printed outside might be <a href=\"https://www.jellypop.design/glossary/bopp-film\">BOPP</a> or polyester, and the inside is often a polyethylene layer that melts to close the pack.</p><p>You will also find it in:</p><ul><li>Liners inside sacks and cartons</li><li>Plain bags for garments and spare parts</li><li>Soft squeeze bottles</li><li>Film around trays of bottles</li></ul><h2>What can it not do?</h2><p>LDPE keeps water out well, but it lets oxygen through. Alone, it is a poor choice for fried snacks, coffee or anything that goes stale in air. That is why it is combined with other layers.</p><p>It also has a low melting point. Do not use it for food that is filled very hot or heated in the pack.</p><h2>What to ask a supplier</h2><ul><li>Is it food grade, and can you show the test report?</li><li>Is it new or recycled material?</li><li>What is the thickness, in micron or gauge?</li><li>Does it meet the current plastic rules for carry bags and packaging?</li></ul>"
+  },
+  {
+    "slug": "3-ply-corrugated-box",
+    "term": "3 Ply Corrugated Box",
+    "heading": "What is a 3 ply corrugated box?",
+    "category": "Pack formats",
+    "also": [
+      "single wall box",
+      "5 ply corrugated box",
+      "7 ply corrugated box"
+    ],
+    "short": "A shipping box with two flat sheets and one wavy layer between them.",
+    "definition": "A 3 ply corrugated box is made from three layers of paper: two flat sheets with one wavy layer between them. It is the standard light shipping box, used for online orders and as the outer carton for small goods.",
+    "meta-title": "3 Ply vs 5 Ply vs 7 Ply Corrugated Box: Which to Use",
+    "meta-description": "A 3 ply corrugated box has two flat sheets and one wavy layer. Compare 3, 5 and 7 ply by weight and use, and learn what to write in a box order.",
+    "related": [
+      "flute-types",
+      "bopp-tape",
+      "mailer-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>3 ply, 5 ply or 7 ply?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Box</th><th>Layers</th><th>Usually suits</th></tr></thead><tbody><tr><td>3 ply</td><td>2 flat, 1 wavy</td><td>Light parcels and small orders</td></tr><tr><td>5 ply</td><td>3 flat, 2 wavy</td><td>Heavier goods, stacked cartons, glass</td></tr><tr><td>7 ply</td><td>4 flat, 3 wavy</td><td>Machinery, export, very heavy loads</td></tr></tbody></table></div><p>Ply is only part of the answer. A 3 ply box in strong paper can beat a 5 ply box in weak paper. The wave size matters too. See <a href=\"https://www.jellypop.design/glossary/flute-types\">flute types</a>.</p><h2>What should you write in an order?</h2><ol><li>Inside size, as length, width, then height</li><li>Ply and flute</li><li>GSM and strength of each paper layer</li><li>Weight that the box must carry</li><li>How high the boxes will be stacked</li><li>Print colours and minimum quantity</li></ol><p>Always give the inside size. If you give the outside size, the product may not fit once the walls take their share.</p><h2>How do you know which one you need?</h2><p>Test it. Pack a real order, tape it, then drop it from waist height on a corner, an edge and each face. Open it and look at the product, not the box. The box is allowed to have a dent.</p><p>Then stack filled boxes as high as your store does and leave them for two days. Board loses strength in damp weather, so leave a margin in the monsoon.</p><h2>Do you need to print it?</h2><p>One colour on brown board looks good and costs little. If the order is small, a plain box with <a href=\"https://www.jellypop.design/glossary/bopp-tape\">printed tape</a> or a sticker does the job. Keep the address label area blank.</p>"
+  },
+  {
+    "slug": "itf-14",
+    "term": "ITF-14",
+    "heading": "What is an ITF-14 barcode?",
+    "category": "Labels and identification",
+    "also": [
+      "carton barcode",
+      "case barcode",
+      "GTIN-14"
+    ],
+    "short": "The 14-digit barcode printed on outer cartons, not on retail packs.",
+    "definition": "ITF-14 is a barcode with 14 digits that identifies a carton of products. It goes on the outer box and is scanned in warehouses. ITF stands for interleaved two of five, which describes how the bars carry the digits.",
+    "meta-title": "ITF-14 Barcode: Meaning, Uses and ITF-14 vs EAN-13",
+    "meta-description": "ITF-14 is the 14-digit barcode printed on shipping cartons. Learn how it differs from the EAN on a retail pack, and how to print it on brown board.",
+    "related": [
+      "ean",
+      "gs1",
+      "3-ply-corrugated-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>ITF-14 or EAN-13?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Point</th><th>ITF-14</th><th><a href=\"https://www.jellypop.design/glossary/ean\">EAN-13</a></th></tr></thead><tbody><tr><td>Digits</td><td>14</td><td>13</td></tr><tr><td>Goes on</td><td>Outer carton</td><td>Single retail pack</td></tr><tr><td>Scanned at</td><td>Warehouse, goods receipt</td><td>Billing counter</td></tr><tr><td>Prints well on brown board</td><td>Yes</td><td>Poorly</td></tr></tbody></table></div><p>The thick frame around an ITF-14 has a purpose. It helps the printing press apply even pressure and stops a scanner from reading only part of the code.</p><h2>How is the number built?</h2><p>The first digit shows the packing level. The next twelve come from the product's own number, and the last is a check digit that is worked out again.</p><p>So a carton of 24 and a carton of 48 of the same biscuit need two different carton numbers. If both carry one code, the warehouse cannot tell them apart.</p><h2>Who needs one?</h2><p>You will probably need it when you supply modern trade chains, large distributors or marketplace warehouses. A brand that only ships single orders to homes can wait. Ask each buyer for its packing guide, since some also want a label with batch and expiry.</p><h2>How do you print it properly?</h2><ul><li>Print it dark on plain board. Red and orange bars do not scan.</li><li>Keep the blank space at both ends.</li><li>Place it on at least two sides, away from edges and tape.</li><li>Print it large. Rough board blurs thin bars.</li><li>Scan a sample after the box is folded, filled and taped.</li></ul><p>Numbers come from <a href=\"https://www.jellypop.design/glossary/gs1\">GS1</a>. Our guide to <a href=\"https://www.jellypop.design/blog/retail-ready-packaging\">retail-ready packaging</a> covers what else buyers check.</p>"
+  },
+  {
+    "slug": "ean",
+    "term": "EAN",
+    "heading": "What is the full form of EAN?",
+    "category": "Labels and identification",
+    "also": [
+      "EAN code",
+      "EAN-13",
+      "European Article Number",
+      "product barcode number"
+    ],
+    "short": "The 13-digit number under the barcode on most retail products.",
+    "definition": "EAN stands for European Article Number, now also called International Article Number. It is the 13-digit number under the barcode on most retail packs. Each product and size has its own number, so a billing counter can tell them apart.",
+    "meta-title": "EAN Full Form, Meaning and How to Read an EAN Code",
+    "meta-description": "EAN is the 13-digit number under most retail barcodes. See the full form, what 890 means, how it is built and the size and colour rules for your pack.",
+    "related": [
+      "gs1",
+      "itf-14",
+      "private-label"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>What do the 13 digits mean?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Part</th><th>What it is</th></tr></thead><tbody><tr><td>First three digits</td><td>The GS1 office that issued the number. India is 890</td></tr><tr><td>Next digits</td><td>The company, then the product</td></tr><tr><td>Last digit</td><td>A check digit that catches reading errors</td></tr></tbody></table></div><p>The 890 is often misread. It shows that the company got its number from GS1 India. It does not prove that the product was made in India.</p><h2>Do you need a new one for each pack?</h2><p>Yes, whenever a shop must tell two items apart. A new flavour, size or multipack needs its own number. A small artwork change usually does not. If you change the net quantity, take a new number.</p><p>Plan for this early. Four flavours in three sizes is twelve numbers, and twelve sets of artwork.</p><h2>How big should the barcode be?</h2><p>The standard size is about 37 mm wide and 26 mm high, including the blank space at the sides. It can be reduced to 80%. Going smaller, or cutting the height, causes scanning trouble.</p><ul><li>Use dark bars on a light background. Black on white is safest.</li><li>Never use red bars. Scanners use red light and cannot see them.</li><li>On a curved bottle, turn the bars like the rungs of a ladder.</li><li>Keep it off folds, seams and the sealing area.</li></ul><h2>Where do you get one?</h2><p>From <a href=\"https://www.jellypop.design/glossary/gs1\">GS1</a> India. Cheap resold numbers exist, but retailers and marketplaces can check who a number belongs to. Scan a printed proof before approving the full run. The outer carton uses a different code, the <a href=\"https://www.jellypop.design/glossary/itf-14\">ITF-14</a>.</p>"
+  },
+  {
+    "slug": "gs1",
+    "term": "GS1",
+    "heading": "What is the full form of GS1?",
+    "category": "Labels and identification",
+    "also": [
+      "GS1 India",
+      "GS1 barcode",
+      "Global Standards 1"
+    ],
+    "short": "The organisation that issues genuine barcode numbers worldwide.",
+    "definition": "GS1 is usually expanded as Global Standards 1, though the organisation simply uses GS1 as its name. It is a not-for-profit body that runs the barcode number system used by shops worldwide. GS1 India issues numbers to companies here.",
+    "meta-title": "GS1 Full Form and Meaning, and What GS1 India Does",
+    "meta-description": "GS1 is the body that issues barcode numbers worldwide. See what it stands for, what GS1 India does, when a brand should register and what to prepare.",
+    "related": [
+      "ean",
+      "itf-14",
+      "plastic-codes"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>What does it give you?</h2><p>GS1 does not print barcodes or approve products. It gives your company a unique set of numbers. You assign one to each product, then your designer or printer turns it into bars.</p><div class=\"table-wrapper\"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>GTIN</td><td>The product's global number</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/ean\">EAN-13</a></td><td>The barcode on a retail pack</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/itf-14\">ITF-14</a></td><td>The barcode on an outer carton</td></tr><tr><td>GS1 DataMatrix or QR</td><td>A square code that can also hold batch and expiry</td></tr></tbody></table></div><h2>When should you register?</h2><p>Register before the artwork is final if you plan to sell in supermarkets or on large marketplaces. You do not need it to sell at an exhibition or on your own website.</p><p>Count your products first, since fees depend on how many numbers you take. Include the sizes and flavours that you expect in the next two years.</p><h2>What should you prepare?</h2><ul><li>Company name, PAN and GST details</li><li>A list of every product, flavour and size</li><li>Turnover details, as the fee can depend on them</li><li>A named person who will keep the number list</li></ul><p>That last point saves trouble. When nobody owns the list, two flavours end up with one number, and the shop's stock count goes wrong.</p><h2>Is a GS1 number compulsory by law?</h2><p>For most consumer products, the demand comes from retailers and marketplaces, not from a general law. Some sectors, such as medicines, have their own coding rules. Check your category before printing. Our <a href=\"https://www.jellypop.design/blog/packaging-checklist-for-startups\">packaging checklist</a> shows where the barcode fits in the process.</p>"
+  },
+  {
+    "slug": "private-label",
+    "term": "Private Label",
+    "heading": "What is a private label?",
+    "category": "FMCG and retail trade",
+    "also": [
+      "store brand",
+      "own label",
+      "private labelling",
+      "white label"
+    ],
+    "short": "A product made by one company and sold under a retailer's own brand.",
+    "definition": "A private label is a product made by one company and sold under another company's brand, usually a retailer's. The retailer decides the name, pack and price. The shop's own pulses, tissues and floor cleaner are typical examples.",
+    "meta-title": "Private Label: Meaning, Examples and vs White Label",
+    "meta-description": "A private label is a product sold under a retailer's own brand and made by someone else. See how it differs from white label and how to compete with one.",
+    "related": [
+      "fmcg",
+      "modern-trade",
+      "ean"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Private label, white label and contract manufacturing</h2><div class=\"table-wrapper\"><table><thead><tr><th>Model</th><th>Who owns the recipe</th><th>Who else sells it</th></tr></thead><tbody><tr><td>Private label</td><td>Retailer, or agreed with the maker</td><td>Usually nobody</td></tr><tr><td>White label</td><td>The manufacturer</td><td>Any brand that buys it</td></tr><tr><td>Contract manufacturing</td><td>Your brand</td><td>Nobody</td></tr></tbody></table></div><p>The words are used loosely in India. Before you sign, ask two questions. Who owns the formula? Can you sell the same product to someone else?</p><h2>Why do retailers like it?</h2><p>They keep more of the margin and control the shelf. They also see what sells, so they enter categories where shoppers care little about the brand. Staples and cleaning products often go first.</p><h2>How can a small brand compete with one?</h2><p>You will rarely win on price. A store brand has no distributor, and it can choose the best shelf spot. Compete where it is weak:</p><ul><li><strong>A clear reason to choose you.</strong> Name one thing that the store brand cannot say.</li><li><strong>A pack that looks like yours.</strong> Many store brands follow the market leader's colours. Looking like the leader puts you in the same crowd.</li><li><strong>A story with a person or place in it.</strong> Retailers seldom have one.</li><li><strong>Small trial packs.</strong> They reduce the risk of trying a name people do not know.</li></ul><h2>Should you make products for a retailer?</h2><p>It can fill spare capacity and teach you about quality checks. The risk is depending on one buyer who can switch. Keep your own brand alive beside it, and keep the two packs clearly different.</p><p>If your pack looks like every other on the shelf, start with our list of <a href=\"https://www.jellypop.design/blog/common-packaging-design-mistakes\">common packaging mistakes</a>.</p>"
+  },
+  {
+    "slug": "planogram",
+    "term": "Planogram",
+    "heading": "What is a planogram?",
+    "category": "FMCG and retail trade",
+    "also": [
+      "shelf plan",
+      "POG",
+      "shelf layout"
+    ],
+    "short": "A drawing that shows where each product sits on a shop shelf.",
+    "definition": "A planogram is a drawing that shows where every product should sit on a shop shelf, and how many packs should face the front. Retail chains use it so that all their stores look the same and staff know what to refill.",
+    "meta-title": "Planogram: Meaning, Example and How Brands Use It | Jellypop",
+    "meta-description": "A planogram is a drawing that shows where each product sits on a shop shelf. Learn the key terms, and how pack size and shape affect your space.",
+    "related": [
+      "endcap",
+      "modern-trade",
+      "general-trade"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Terms you will hear</h2><div class=\"table-wrapper\"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Facing</td><td>One pack visible at the front of the shelf</td></tr><tr><td>Eye level</td><td>The shelves that shoppers see first</td></tr><tr><td>Block</td><td>One brand's packs placed together</td></tr><tr><td>Shelf share</td><td>Your part of the total space</td></tr><tr><td>Out of stock</td><td>A gap where your product should be</td></tr></tbody></table></div><h2>Why does it matter for pack design?</h2><p>The planogram decides how much of your pack anyone sees. Two facings of a 10 cm pouch give you 20 cm of shelf. The same space holds three facings of a narrower pack.</p><p>Measure these before you fix the size:</p><ul><li><strong>Height.</strong> Shelves have a limit. A tall pouch may end up on the bottom.</li><li><strong>Width.</strong> Wider packs get fewer facings.</li><li><strong>Stability.</strong> A pouch that leans hides its own name.</li><li><strong>Tray.</strong> Shelf-ready trays keep a small brand's packs facing forward.</li></ul><h2>An example</h2><p>Say you sell four flavours and the buyer offers four facings. You can show one pack of each, which looks scattered. Or you can show two flavours with two facings each, which looks like a brand. New brands often do better with the second choice.</p><p>Strong colour blocks help here. When packs share one layout and change only the colour, four facings read as a group from across the aisle.</p><h2>Does it apply to kirana shops?</h2><p>Not formally. A kirana owner arranges shelves by habit and space. The ideas still help. Ask where your pack will stand, take a photo and design for that spot. See <a href=\"https://www.jellypop.design/glossary/general-trade\">general trade</a>.</p>"
+  },
+  {
+    "slug": "endcap",
+    "term": "Endcap",
+    "heading": "What is an endcap?",
+    "category": "FMCG and retail trade",
+    "also": [
+      "end cap display",
+      "gondola end",
+      "end of aisle display"
+    ],
+    "short": "The display at the end of a supermarket aisle.",
+    "definition": "An endcap is the shelf or display at the end of a supermarket aisle. Shoppers pass it even if they never walk down the aisle, so stores use it for offers and launches. Brands usually pay or give a discount to be there.",
+    "meta-title": "Endcap Display: Meaning, Cost Questions and Design Tips",
+    "meta-description": "An endcap is the display at the end of a shop aisle. See why brands pay for it, what to agree with the store and how to design one people notice.",
+    "related": [
+      "planogram",
+      "modern-trade",
+      "private-label"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>How does it compare with other displays?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Display</th><th>Where it is</th><th>Best for</th></tr></thead><tbody><tr><td>Endcap</td><td>End of an aisle</td><td>Launches and offers</td></tr><tr><td>Checkout rack</td><td>By the billing counter</td><td>Small impulse items</td></tr><tr><td>Floor stand</td><td>Open floor space</td><td>A full range</td></tr><tr><td>Shelf strip or wobbler</td><td>On the normal shelf</td><td>Pointing to your pack</td></tr></tbody></table></div><h2>Is it worth paying for?</h2><p>Work it out before you agree. Take the extra packs you expect to sell, multiply by your margin on each, and compare it with the fee. Include the discount and the cost of the printed display.</p><p>Many small brands find that it does not pay back in the same month. It can still make sense for a launch, if the aim is for people to try the product. Be clear about which of the two you want.</p><h2>What should you agree with the store?</h2><ul><li>Exact dates and the exact position</li><li>Who sets it up and who refills it</li><li>Stock level, so that it is not empty by Saturday</li><li>Sales numbers for the period, shared with you</li><li>Permission to take photos for your records</li></ul><h2>How do you design one?</h2><p>People walk past at an angle and give it about two seconds.</p><ol><li>Use one message, such as the product's name and its single best reason.</li><li>Make the packs the largest thing in view. Do not hide them behind card.</li><li>Repeat one pack many times. A wall of one colour stands out more than a mix.</li><li>Put the price where a child could read it.</li></ol><p>Your pack does most of the work, so it must be readable from three metres. Our guide to <a href=\"https://www.jellypop.design/blog/how-packaging-design-influences-buying-decisions\">how packaging affects buying</a> explains why.</p>"
+  },
+  {
+    "slug": "stockist",
+    "term": "Stockist",
+    "heading": "What does stockist mean?",
+    "category": "FMCG and retail trade",
+    "also": [
+      "authorised stockist",
+      "stockiest",
+      "stockist meaning"
+    ],
+    "short": "A trader who buys stock from a company and supplies shops in an area.",
+    "definition": "A stockist is a trader who buys goods from a company or a larger dealer, stores them and supplies shops in one area. The stockist owns the stock and earns a margin. The word is common in medicines and FMCG.",
+    "meta-title": "Stockist Meaning, Role and Stockist vs Distributor",
+    "meta-description": "A stockist buys goods from a company and supplies shops in one area. See how the role differs from a distributor and what to check before appointing one.",
+    "related": [
+      "super-stockist",
+      "c-and-f-agent",
+      "general-trade"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Where does a stockist fit in the chain?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Link</th><th>Buys from</th><th>Sells to</th></tr></thead><tbody><tr><td><a href=\"https://www.jellypop.design/glossary/c-and-f-agent\">C&F agent</a></td><td>Does not buy, only stores</td><td>Sends to stockists</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/super-stockist\">Super stockist</a></td><td>Company</td><td>Smaller stockists</td></tr><tr><td>Stockist</td><td>Company or super stockist</td><td>Shops</td></tr><tr><td>Retailer</td><td>Stockist</td><td>Shoppers</td></tr></tbody></table></div><h2>Is it the same as a distributor?</h2><p>Often, yes. Many companies use the two words for the same job. Where they differ, a distributor has a sales team that visits shops and takes orders. A stockist may only hold stock and supply what is asked for.</p><p>Do not rely on the title. Write down who visits shops, how often, and who pays those people.</p><h2>What should you check before you appoint one?</h2><ul><li>How many shops do they bill each week? Ask to see it.</li><li>Which brands do they carry already, and do any compete with yours?</li><li>Is the store clean, dry and raised off the floor?</li><li>How much credit do they give shops, and how long do they take to pay?</li><li>Will they share sales to shops, and not only what they buy from you?</li></ul><p>The last one matters most. Stock sitting with a stockist looks like a sale in your books, though no shopper has bought it.</p><h2>How does packaging help a stockist?</h2><p>They handle cartons all day. Print the product name, flavour, quantity, batch and expiry on two sides of the outer box. If flavours look alike in a dark godown, the wrong one goes out.</p><p>A carton that a small shop can afford in full also sells faster. Ask three shops what quantity they would buy at once. For the wider picture, see <a href=\"https://www.jellypop.design/glossary/general-trade\">general trade</a>.</p>"
+  },
+  {
+    "slug": "fefo",
+    "term": "FEFO",
+    "heading": "What is the full form of FEFO?",
+    "category": "FMCG and retail trade",
+    "also": [
+      "first expired first out",
+      "FEFO method",
+      "expiry-based stock rotation"
+    ],
+    "short": "First expired, first out: the stock that expires soonest leaves first.",
+    "definition": "FEFO stands for first expired, first out. It is a way of managing stock where the items closest to their expiry date are sent out first, whatever day they arrived. Food, medicine and cosmetics businesses use it to cut waste.",
+    "meta-title": "FEFO Full Form, Meaning and FEFO vs FIFO With Example",
+    "meta-description": "FEFO means first expired, first out. Stock with the nearest expiry leaves first. See how it differs from FIFO, with an example and labelling tips.",
+    "related": [
+      "fmcg",
+      "stockist",
+      "itf-14"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>FEFO or FIFO?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Point</th><th>FEFO</th><th>FIFO</th></tr></thead><tbody><tr><td>Full form</td><td>First expired, first out</td><td>First in, first out</td></tr><tr><td>Decides by</td><td>Expiry date</td><td>Arrival date</td></tr><tr><td>Suits</td><td>Food, medicine, cosmetics</td><td>Hardware, garments, stationery</td></tr><tr><td>Needs</td><td>Expiry recorded for each batch</td><td>Arrival date recorded</td></tr></tbody></table></div><h2>An example</h2><p>A batch of cookies arrives on 1 March and expires on 30 August. A second batch arrives on 10 March, but it was made earlier and expires on 15 July.</p><p>Under FIFO, the first batch goes out first, and the second gets older on the rack. Under FEFO, the second batch leaves first because it expires sooner. With food, that is what you want.</p><h2>Why should a brand owner care?</h2><p>Large retailers often refuse stock that has used up too much of its life. Quick commerce warehouses may have similar limits. If your godown sends the wrong batch, the whole delivery can come back.</p><p>Ask each buyer how much shelf life must remain on arrival, and put it in your dispatch checklist.</p><h2>How can packaging make it easier?</h2><ul><li>Print batch and expiry on two sides of the outer carton, large enough to read from a step away.</li><li>Use one date format on every product.</li><li>Leave an uncoated patch for date printing, since ink rubs off gloss.</li><li>Put cartons with the nearest dates at the front of the rack.</li></ul><p>None of this costs much, and it can be done in the next print run. The carton's barcode, the <a href=\"https://www.jellypop.design/glossary/itf-14\">ITF-14</a>, identifies the product. By itself it does not carry the expiry date.</p>"
+  },
+  {
+    "slug": "mailer-box",
+    "term": "Mailer Box",
+    "heading": "What is a mailer box?",
+    "category": "Pack formats",
+    "also": [
+      "D2C box",
+      "self-locking box",
+      "corrugated mailer"
+    ],
+    "short": "A self-locking cardboard box made for online orders.",
+    "definition": "A mailer box is a flat-packed corrugated box that folds into shape and locks with its own flaps. It is made for online orders. It opens like a book, so the customer sees the inside of the lid first.",
+    "meta-title": "Mailer Box: Meaning, Sizes and Design Tips for D2C",
+    "meta-description": "A mailer box is a self-locking box that ships without much tape. See when a D2C brand should use one, how to size it and how to print it on a budget.",
+    "related": [
+      "3-ply-corrugated-box",
+      "flute-types",
+      "rigid-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Mailer box or ordinary carton?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Point</th><th>Mailer box</th><th>Ordinary carton</th></tr></thead><tbody><tr><td>Closing</td><td>Tucks in, needs little tape</td><td>Taped top and bottom</td></tr><tr><td>Opening</td><td>Neat, one movement</td><td>Cut with a knife</td></tr><tr><td>Cost</td><td>Higher for each box</td><td>Lower</td></tr><tr><td>Strength</td><td>Good for light orders</td><td>Better for heavy or stacked goods</td></tr><tr><td>Suits</td><td>Beauty, gifts, subscriptions</td><td>Bulk, refills, heavy items</td></tr></tbody></table></div><h2>What size should it be?</h2><p>Choose the smallest box that fits your most common order with a little padding. Check your last hundred orders before deciding. Most brands find that two sizes cover nearly everything.</p><p>Size affects what you pay the courier. Delhivery, for example, <a href=\"https://help.delhivery.com/docs/calculating-volumetric-weight\">divides length × breadth × height in cm by 5,000</a>. That gives a volumetric weight. Parcels over 1 kg are charged on the higher of that and the real weight. Empty space costs money.</p><h2>How do you design it on a small budget?</h2><ol><li>Print one colour on brown board, outside only.</li><li>Put the surprise inside the lid, where the customer looks first.</li><li>Use a sleeve, sticker or card for anything that changes, such as festival messages.</li><li>Leave a flat blank area for the courier label. It will cover whatever is under it.</li></ol><h2>When is it a poor choice?</h2><p>Skip it for very low-priced products, where the box can cost more than your margin. Glass jars may need a stronger outer box as well. Also avoid printing an expensive product's name on the outside, since it tells everyone what is inside.</p><p>For the full picture, read our guide to <a href=\"https://www.jellypop.design/blog/ecommerce-packaging\">ecommerce packaging</a>.</p>"
+  },
+  {
+    "slug": "hang-tag",
+    "term": "Hang Tag",
+    "heading": "What is a hang tag?",
+    "category": "Pack formats",
+    "also": [
+      "swing tag",
+      "garment tag",
+      "product tag"
+    ],
+    "short": "The card tied to clothes, jewellery and craft products.",
+    "definition": "A hang tag is a small card tied or pinned to a product such as clothing, jewellery or a handmade item. It carries the brand name, price, size and care details. It is also called a swing tag.",
+    "meta-title": "Hang Tag: Meaning, Sizes, Materials and What to Print",
+    "meta-description": "A hang tag is the card tied to clothes, jewellery and crafts. See common sizes, paper weights, string options and what details to print on each side.",
+    "related": [
+      "art-paper",
+      "embossing",
+      "hologram-sticker"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>What goes on each side?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Side</th><th>Put here</th><th>Leave out</th></tr></thead><tbody><tr><td>Front</td><td>Brand name, and one line on what makes it special</td><td>Long stories</td></tr><tr><td>Back</td><td>Size, price, product code, barcode, maker's details</td><td>Decoration behind the barcode</td></tr><tr><td>Second tag or fold</td><td>Care, material, how it was made</td><td>Anything already on the back</td></tr></tbody></table></div><p>Packed garments and loose garments can have different labelling duties. Ask your compliance adviser which price and maker details apply to you.</p><h2>What size and paper?</h2><p>A common size is about 5 × 9 cm, close to a visiting card. Use 300 GSM or thicker, or it will bend in a day on the rack.</p><ul><li><strong>Coated card</strong> prints photos and bright colour well.</li><li><strong>Uncoated or cotton card</strong> suits natural and handmade brands.</li><li><strong>Kraft card</strong> looks earthy and takes dark ink best.</li></ul><p>Round the corners if the fabric is delicate. Sharp corners can pull threads.</p><h2>How should it be attached?</h2><p>Cotton thread and a safety pin suit most garments. Plastic loops are quicker, though they can leave a hole in fine fabric. For jewellery, use thin thread and a tag small enough not to hide the piece.</p><h2>Is it worth spending on?</h2><p>For clothes and crafts, the tag is often the only packaging that a shopper touches before buying. A heavier card is a small cost for each piece. Pick one good detail, such as <a href=\"https://www.jellypop.design/glossary/embossing\">embossing</a>, and leave the rest plain.</p><p>Hold the tag next to the product and ask if they look like one brand. If you are not sure, read <a href=\"https://www.jellypop.design/blog/how-visual-identity-affects-conversions\">how visual identity affects sales</a>.</p>"
+  },
+  {
+    "slug": "sleeve-box",
+    "term": "Sleeve Box",
+    "heading": "What is a sleeve box?",
+    "category": "Pack formats",
+    "also": [
+      "sleeve packaging",
+      "slide box",
+      "packaging sleeve",
+      "belly band"
+    ],
+    "short": "A box or tray with a printed outer band that slides on and off.",
+    "definition": "A sleeve box has two parts: an inner tray or box, and a printed outer band that slides over it. The band is the sleeve. It carries the branding, holds the pack closed and can be changed without changing the box.",
+    "meta-title": "Sleeve Box: Meaning, Uses and Sleeve Packaging Ideas",
+    "meta-description": "A sleeve box is a tray or pack with a printed band that slides over it. See when a sleeve saves money, how tight it should be and mistakes to avoid.",
+    "related": [
+      "rigid-box",
+      "mono-carton",
+      "mailer-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Where does a sleeve make sense?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Situation</th><th>Why a sleeve helps</th></tr></thead><tbody><tr><td>Many flavours, small volumes</td><td>One plain box, several sleeves</td></tr><tr><td>Festival edition</td><td>Change the sleeve and keep the box</td></tr><tr><td>Clear food trays</td><td>Shows the food and adds branding</td></tr><tr><td>Gift sets</td><td>Sliding it off feels special</td></tr><tr><td>Testing a new design</td><td>A short run costs less than a new box</td></tr></tbody></table></div><h2>How tight should it be?</h2><p>Too loose and it falls off in transit. Too tight and the customer fights with it. The printer needs a real filled pack to get it right, because food trays bulge and lids have rims.</p><p>Ask for a blank sample. Put it on, turn the pack upside down and shake it gently. It should stay. Then pull it with two fingers. It should move.</p><h2>What should you print where?</h2><p>The sleeve will be thrown away first. If batch, expiry, storage or safety details are only on the sleeve, the customer loses them. Repeat the important ones on the inner pack.</p><p>Also check what shows when the sleeve is off. A plain inner box with one printed word looks planned. A blank one can look unfinished.</p><h2>Common mistakes</h2><ul><li>Artwork does not line up between the sleeve and the box.</li><li>Dark ink rubs off where the two surfaces slide.</li><li>The sleeve hides the clear window.</li><li>Two open ends let dust in on a shop shelf.</li></ul><p>If the sleeve must carry weight or stack, it is doing the wrong job. Use a <a href=\"https://www.jellypop.design/glossary/mono-carton\">mono carton</a> instead. For a heavier gift feel, compare a <a href=\"https://www.jellypop.design/glossary/rigid-box\">rigid box</a>.</p>"
+  },
+  {
+    "slug": "printing-plate",
+    "term": "Printing Plate",
+    "heading": "What is a printing plate?",
+    "category": "Print and production",
+    "also": [
+      "offset plate",
+      "CTP plate",
+      "flexo plate"
+    ],
+    "short": "The metal or rubber sheet that carries the image to be printed.",
+    "definition": "A printing plate is a sheet of metal, rubber or plastic that holds the image to be printed. Ink sticks to the image area and is passed to the paper or film. Each colour normally needs its own plate.",
+    "meta-title": "Printing Plate: Meaning, Types and Who Pays for It",
+    "meta-description": "A printing plate carries the image that is transferred to paper or film. See the plate for each process, why colours add cost and what to ask in a quote.",
+    "related": [
+      "flexographic-printing",
+      "gravure-printing",
+      "dieline"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Which process uses which plate?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Process</th><th>What holds the image</th><th>Common for</th></tr></thead><tbody><tr><td>Offset</td><td>Thin aluminium plate</td><td>Cartons, leaflets, labels</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/flexographic-printing\">Flexo</a></td><td>Soft raised plate</td><td>Corrugated boxes, labels, film</td></tr><tr><td><a href=\"https://www.jellypop.design/glossary/gravure-printing\">Gravure</a></td><td>Engraved metal cylinder</td><td>Long runs of pouches</td></tr><tr><td>Digital</td><td>None</td><td>Short runs and samples</td></tr></tbody></table></div><h2>Why does this affect your cost?</h2><p>Plates are paid for once, before the first good sheet. In a small order, they make up a large part of the price for each pack. In a large one, they nearly disappear.</p><p>A full-colour design uses four plates: cyan, magenta, yellow and black. Add a special brand colour and that is a fifth. Ten flavours with separate artwork can mean ten full sets.</p><p>One way to save is to share plates. Keep the layout and the black text the same across flavours, and change as few colours as you can. Ask the printer before the design starts.</p><h2>What should you ask in a quote?</h2><ul><li>Is the plate or cylinder cost included or separate?</li><li>Who owns the plates after the job?</li><li>How long will you store them, and can I reorder from them?</li><li>What happens to the cost if one word changes?</li></ul><p>That last question matters. A change in price or address can mean a new plate. Keep details that change often in an area that is printed separately.</p><h2>Before the plates are made</h2><p>Check the final file line by line. This is the last cheap moment to fix a mistake. Our guide to a <a href=\"https://www.jellypop.design/blog/packaging-design-quotation\">packaging design quotation</a> lists who should check what.</p>"
+  },
+  {
+    "slug": "maplitho-paper",
+    "term": "Maplitho Paper",
+    "heading": "What is maplitho paper?",
+    "category": "Materials",
+    "also": [
+      "uncoated paper",
+      "woodfree paper",
+      "offset paper"
+    ],
+    "short": "Smooth uncoated paper that is easy to write on.",
+    "definition": "Maplitho paper is a smooth, white, uncoated paper that takes pen ink well. It is used for notebooks, letterheads, books, forms and leaflets. The name is used mostly in India. Elsewhere, similar paper is sold as offset or woodfree paper.",
+    "meta-title": "Maplitho Paper: Meaning, GSM, Uses and vs Art Paper",
+    "meta-description": "Maplitho is smooth uncoated paper used for notebooks, leaflets and letterheads. See GSM choices, how it compares with art paper and when to use it in packs.",
+    "related": [
+      "art-paper",
+      "duplex-board",
+      "hang-tag"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Maplitho or art paper?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Point</th><th>Maplitho</th><th><a href=\"https://www.jellypop.design/glossary/art-paper\">Art paper</a></th></tr></thead><tbody><tr><td>Surface</td><td>Uncoated, no shine</td><td>Coated, gloss or matte</td></tr><tr><td>Writing with a pen</td><td>Easy</td><td>Ink can smudge</td></tr><tr><td>Photos</td><td>Softer, duller</td><td>Sharp and bright</td></tr><tr><td>Feel</td><td>Natural, like a notebook</td><td>Smooth, like a magazine</td></tr><tr><td>Folding small</td><td>Folds well</td><td>May crack when heavy</td></tr></tbody></table></div><h2>Which GSM should you choose?</h2><ul><li><strong>60 to 70 GSM:</strong> instruction leaflets folded into small boxes</li><li><strong>70 to 80 GSM:</strong> notebooks and general printing</li><li><strong>90 to 100 GSM:</strong> letterheads and thank-you notes</li><li><strong>120 GSM and above:</strong> covers and inserts that need body</li></ul><p>Thin paper lets print show through from the other side. If your leaflet has text on both sides, ask for a sample and hold it to the light.</p><h2>Where does it fit in packaging?</h2><p>It is rarely the outer pack. It works inside the box: a recipe card, a how-to-use leaflet, a handwritten-style note. It also suits paper labels on dry products where you want a natural look.</p><p>It is a poor choice for anything wet, oily or chilled. Uncoated paper soaks up stains quickly.</p><h2>What happens to colour?</h2><p>Ink sinks into uncoated paper, so colours look darker and less bright than on your screen. A soft pastel may turn muddy. Ask the printer for a proof on the actual paper, and make light colours a little lighter in the file.</p><p>If your brand colour must match across a glossy pouch and an uncoated card, choose the shade using samples of both. Your <a href=\"https://www.jellypop.design/fmcg-packaging-design\">packaging designer</a> should plan for this.</p>"
+  },
+  {
+    "slug": "bag-in-box",
+    "term": "Bag in Box",
+    "heading": "What is bag in box packaging?",
+    "category": "Pack formats",
+    "also": [
+      "bag-in-box packaging",
+      "BIB",
+      "boxed liquid pack"
+    ],
+    "short": "A soft bag of liquid inside a cardboard box, often with a tap.",
+    "definition": "Bag in box is a pack with a soft plastic bag of liquid inside a cardboard box, usually with a tap or spout. As the liquid runs out, the bag collapses. Little air gets in, so the contents stay fresh for longer after opening.",
+    "meta-title": "Bag in Box Packaging: Meaning, Uses, Pros and Cons",
+    "meta-description": "Bag in box is a soft bag of liquid inside a cardboard box with a tap. See which products suit it, what it costs you in design and what to test first.",
+    "related": [
+      "spout-pouch",
+      "tetra-pack",
+      "3-ply-corrugated-box"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Which products suit it?</h2><div class=\"table-wrapper\"><table><thead><tr><th>Product</th><th>Why it works</th><th>Watch out for</th></tr></thead><tbody><tr><td>Cooking oil, 5 litres and up</td><td>Cheaper to ship than tins</td><td>Oil stains on the box</td></tr><tr><td>Juice and syrup for cafes</td><td>Clean pouring from a tap</td><td>Hygiene of the tap</td></tr><tr><td>Drinking water</td><td>Flat when empty</td><td>Weight when lifted</td></tr><tr><td>Cleaning liquids</td><td>Less plastic than a can</td><td>Mark it clearly as not for drinking</td></tr><tr><td>Wine</td><td>Lasts longer once opened</td><td>State excise rules</td></tr></tbody></table></div><p>It is mostly for bulk. Under about two litres, a bottle or a <a href=\"https://www.jellypop.design/glossary/spout-pouch\">spout pouch</a> is normally simpler.</p><h2>What are the benefits?</h2><ul><li>Empty packs arrive flat, so they take little storage space.</li><li>The box has four large sides to print on.</li><li>There is less plastic than in a rigid can of the same size.</li><li>Nothing shatters.</li></ul><h2>What can go wrong?</h2><p><strong>The box goes soft.</strong> A slow leak or a wet floor weakens the board. Ask for a water-resistant coating.</p><p><strong>The handle tears.</strong> Five litres of water weighs five kilos. Test the handle with a full pack, on stairs.</p><p><strong>People do not know how to open it.</strong> Print three small drawings beside the tap.</p><p><strong>The two parts are hard to recycle together.</strong> Tell people to pull the bag out and recycle the box.</p><h2>What should the design do?</h2><p>It sits on a kitchen counter for weeks, so treat it as an object people live with. Keep one side calm and face it forward. Put the legal details and instructions on the other sides. Our guide to <a href=\"https://www.jellypop.design/blog/oil-packaging\">cooking oil packaging</a> compares it with bottles, tins and pouches.</p>"
+  },
+  {
+    "slug": "plastic-codes",
+    "term": "Plastic Codes",
+    "heading": "What do plastic codes mean?",
+    "category": "Labels and identification",
+    "also": [
+      "resin identification code",
+      "plastic recycling codes",
+      "recycling numbers"
+    ],
+    "short": "The numbers 1 to 7 that show which plastic a pack is made from.",
+    "definition": "Plastic codes are the numbers 1 to 7 printed or moulded on a pack, usually inside a triangle. Each number names the type of plastic. The code helps sorters. It does not promise that the pack will be recycled.",
+    "meta-title": "Plastic Codes 1 to 7: Meaning, Chart and Packaging Uses",
+    "meta-description": "Plastic codes are the numbers 1 to 7 inside the triangle on a pack. See what each one means, which packs use it and why it does not promise recycling.",
+    "related": [
+      "pet-bottle",
+      "ldpe",
+      "bopp-film"
+    ],
+    "updated-date": "2027-01-01",
+    "draft": true,
+    "content": "<h2>Plastic code chart</h2><div class=\"table-wrapper\"><table><thead><tr><th>Code</th><th>Plastic</th><th>Common packs</th></tr></thead><tbody><tr><td>1</td><td>PET</td><td>Water and drink bottles, jars</td></tr><tr><td>2</td><td>HDPE</td><td>Shampoo bottles, cans, caps</td></tr><tr><td>3</td><td>PVC</td><td>Some blisters and films</td></tr><tr><td>4</td><td>LDPE</td><td>Soft bags, liners</td></tr><tr><td>5</td><td>PP</td><td>Tubs, caps, labels, BOPP film</td></tr><tr><td>6</td><td>PS</td><td>Foam trays, cups</td></tr><tr><td>7</td><td>Other</td><td>Mixed or layered plastics</td></tr></tbody></table></div><h2>Which ones are easier to recycle?</h2><p>Bottles and jars in codes 1 and 2 have the best-developed collection in most places. Code 5 is improving. Foam and layered films are hard, because they are light, dirty or made of several plastics stuck together.</p><p>Most printed snack pouches are layered, so they fall under code 7. If recycling matters to your brand, ask your supplier about a pouch made from one plastic family. Check the shelf life before you switch.</p><h2>What should you put on your pack?</h2><ul><li>Ask the supplier which code applies. Do not guess from the feel.</li><li>Keep the symbol small and clear, near the disposal message.</li><li>Check what India's plastic waste rules ask for on your type of pack, such as the registration number.</li><li>Do not turn the triangle into a large green badge. Shoppers read it as a promise.</li></ul><h2>Is one code safer for food?</h2><p>The code names the plastic and not its grade. A food-grade PP tub and an industrial one both show 5. Ask for a food-contact test report, whatever the number says.</p><p>For the design side, our guide to <a href=\"https://www.jellypop.design/blog/packaging-design-trends-in-india\">packaging trends in India</a> covers paper and single-material packs.</p>"
   }
 ]
