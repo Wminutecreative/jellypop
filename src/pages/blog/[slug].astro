@@ -79,6 +79,10 @@ const url = `https://www.jellypop.design/blog/${f.slug}`;
       }
     </style>
     <style is:global>
+      /* Let the grid column shrink so wide tables scroll inside .table-wrapper */
+      .content32_content {
+        min-width: 0;
+      }
       .table-wrapper {
         width: 100%;
         overflow-x: auto;
