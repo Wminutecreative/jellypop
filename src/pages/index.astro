@@ -4,6 +4,31 @@ import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
 import GlobalEmbeds from "../components/GlobalEmbeds.astro";
 import PopupForm from "../components/PopupForm.astro";
+
+const siteUrl = "https://www.jellypop.design";
+const siteSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
+      name: "Jellypop",
+      alternateName: "Jellypop Studio",
+      url: `${siteUrl}/`,
+      logo: `${siteUrl}/images/webclip.png`,
+      description:
+        "Branding and packaging design studio for Indian D2C brands.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      name: "Jellypop",
+      url: `${siteUrl}/`,
+      inLanguage: "en",
+      publisher: { "@id": `${siteUrl}/#organization` },
+    },
+  ],
+};
 ---
 
 <Layout
@@ -13,6 +38,7 @@ import PopupForm from "../components/PopupForm.astro";
   wfPageId="67fcb446aacc24d0d7bdcb9d"
 >
   <Fragment slot="head-extra">
+    <script type="application/ld+json" set:html={JSON.stringify(siteSchema)} />
     <script
       async
       src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-modal@1/modal.js"
@@ -453,9 +479,12 @@ import PopupForm from "../components/PopupForm.astro";
                       <div class="home_solutions_service-tag">
                         Identity Design
                       </div>
-                      <div class="home_solutions_service-tag">
+                      <a
+                        class="home_solutions_service-tag"
+                        href="/fmcg-packaging-design"
+                      >
                         Packaging Design
-                      </div>
+                      </a>
                       <div class="home_solutions_service-tag">
                         Website Design
                       </div>

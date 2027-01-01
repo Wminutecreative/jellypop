@@ -14,7 +14,10 @@ const sitemapAlias = {
   },
 };
 
+// Utility pages, which also set `noindex` on their Layout.
+const unlisted = ['/401/', '/style-guide/'];
+
 export default defineConfig({
   site: 'https://www.jellypop.design',
-  integrations: [sitemap(), sitemapAlias],
+  integrations: [sitemap({ filter: (page) => !unlisted.includes(new URL(page).pathname) }), sitemapAlias],
 });
