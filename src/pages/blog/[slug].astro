@@ -642,7 +642,7 @@ const url = `https://www.jellypop.design/blog/${f.slug}`;
         "@type": "BlogPosting",
         headline: f.name,
         description: description,
-        image: image,
+        image: new URL(image, url).href,
         datePublished: f["published-date"],
         dateModified: f["updated-date"] || f["published-date"],
         mainEntityOfPage: url,
